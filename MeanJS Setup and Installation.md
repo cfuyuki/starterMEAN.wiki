@@ -85,7 +85,9 @@ If you fail to see those folders and files, especially when lacking public/lib f
 
 
 > $ npm cache clean 
+
 > $ npm update 
+
 > $ bower update 
 
 
