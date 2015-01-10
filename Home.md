@@ -16,12 +16,12 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 ![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/efedd708-5fd9-45ca-b301-03fd71f83db2.png?resizeSmall&width=832)
 
 
-# 2. Install NodeJS components GLOBALLY using npm
+## 2. Install NodeJS components GLOBALLY using npm
 
---------------------------------------------------------------------------------------
+
 *Note:
 Remember to run your command line utility as ADMINISTRATOR when excuting codes.
---------------------------------------------------------------------------------------
+
 
 
 *definition of syntax
