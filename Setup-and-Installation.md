@@ -2,9 +2,9 @@
 ## 1. Preparation
 
 
-> Windows command utility: powershell (or command promt)
+> - Windows command utility: powershell (or command promt)
 
-> install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
+> - install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
 
 
 **Attention**
@@ -16,7 +16,7 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 
 ## 2. Install NodeJS components GLOBALLY using npm
 
-> Run the following command
+> - Run the following commands
 
 `$ npm install -g bower`
 
@@ -41,8 +41,11 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 **What's installed on this step**
 
 bower: package manager for client side activity like angular
+
 grunt: task runner
+
 yo: scaffolding tool, input and pre-filling parts of your app based on your preferences (install app files on locally? )
+
 meanjs generator: code generator that will be used by Yo to create meanjs app.
 
 
