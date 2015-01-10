@@ -31,10 +31,6 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 `$ npm install -g generator-meanjs `
 
 
-**Note** 
-
-Remember to run your command line utility as ADMINISTRATOR when excuting codes.
-
 **Quick npm definition** 
 
 * npm: Node’s package manaer (packag manager for server-side)
@@ -52,4 +48,8 @@ yo: scaffolding tool, input and pre-filling parts of your app based on your pref
 
 meanjs generator: code generator that will be used by Yo to create meanjs app.
 
+
+**Attention** 
+
+Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
