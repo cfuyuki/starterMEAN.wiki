@@ -68,3 +68,13 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
 
 > **1. Locate your project folder**
+
+`$ cd C:\Users\Chie\Documents\MEAN\starterMEAN`
+
+> **2. install meanjs by YO in the location above**
+
+`$ yo meanjs `
+
+> **Check your project folder should have the structure as seen below**
+
+![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/364e6fe9-07ef-45a5-88c6-eec2e1b34472.png?resizeSmall&width=832)
