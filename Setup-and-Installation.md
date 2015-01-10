@@ -21,10 +21,10 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
 **Quick npm syntax** 
 
-Node’s package manaer (packag manager for server side)
-$: means the code will go into command line, so when type ignore.
-intall ( you can use "update" instead of "install" when there is already existing itallation)
--g: global
+* Node’s package manaer (packag manager for server side)
+* $: means the code will go into command line, so when type ignore.
+* intall ( you can use "update" instead of "install" when there is already existing itallation)
+* -g: global
 
 **What's installed on this step**
 
