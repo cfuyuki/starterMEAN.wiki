@@ -9,3 +9,5 @@ The content of this repo is based on BOSSABLE's tutorial for meanjs stack applic
 --------------------------------------------------------------------------------------
 **Attention**:
 When installing git, remember to choose "Run Git from the Windows Command Prompt" on "Adjusting your PATH environment". Otherwise, you might see a blank landing page.
+
+
