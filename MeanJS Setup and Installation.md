@@ -81,7 +81,7 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
 **Attention**
 
-If you fail to see those folders and files, especially when lacking public/lib folder, go back "Attention" on 1. Prepare the following on your PC or run the following:
+If you fail to see those folders and files, especially when lacking public/lib folder, go back "Attention" on 1. Prepare the following on your PC or run one of the followings:
 
 
 > $ npm cache clean 
