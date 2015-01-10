@@ -3,9 +3,9 @@
 
 
 
-> 1. Windows command utility: powershell (or command promt)
+> **1. Windows command utility: powershell (or command promt)**
 
-> 2. install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
+> **2. install the following: phython, node.js, git, IDE (Webstorm or Sublime text)**
 
 
 
@@ -19,7 +19,7 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 ## 2. Install NodeJS components GLOBALLY using npm
 
 
-> 1. Run the following commands
+> **1. Run the following commands**
 
 
 `$ npm install -g bower`
@@ -53,3 +53,7 @@ meanjs generator: code generator that will be used by Yo to create meanjs app.
 
 Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
+
+## 3. Install MeanJS LOCALLY using YO and Create MEAN App
+
+>** 1. Locate your project folder**
