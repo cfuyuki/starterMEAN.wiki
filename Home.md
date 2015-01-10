@@ -2,4 +2,4 @@ The content of this repo is based on BOSSABLE's tutorial for meanjs stack applic
 
 http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/
 
-1. Setup and Installtion
+1. MeanJS Setup and Installtion
