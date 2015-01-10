@@ -15,7 +15,9 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 ## 2. Install NodeJS components GLOBALLY using npm
 
 
-**Note** Remember to run your command line utility as ADMINISTRATOR when excuting codes.
+**Note** 
+
+Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
 **Quick npm syntax** 
 
@@ -25,6 +27,7 @@ intall ( you can use "update" instead of "install" when there is already existin
 -g: global
 
 **What's installed on this step**
+
 bower: package manager for client side activity like angular
 grunt: task runner
 yo: scaffolding tool, input and pre-filling parts of your app based on your preferences (install app files on locally? )
