@@ -1,14 +1,10 @@
 The content of this repo is based on BOSSABLE's tutorial for meanjs stack application. ( [BOSSABLE.com Tutorial] (http://www.bossable.com/303/install-mean-stack/) day #0-1 )
 
-## 1. Preparation:
+## 1. Preparation
 
--Windows command utility
+-Windows command utility: powershell (or command promt)
 
-powershell (or command promt)
-
--install the following
-
-phython, node.js, git, IDE (Webstorm or Sublime text)
+-install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
 
 --------------------------------------------------------------------------------------
 **Attention**:
