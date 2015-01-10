@@ -125,3 +125,13 @@ If you fail to see those folders and files, especially when lacking public/lib f
 
 
 > **Execute grunt in your command liner.**
+
+`$ grunt`
+
+
+## 6. Done! Check app landing page on http://localhost:3000 your browser!
+
+
+![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/4b5f1e8f-65f8-4d64-ad23-22318b9ebf19.png?resizeSmall&width=832)
+
+
