@@ -9,11 +9,16 @@
 
 
 
+***
+
 **Attention**
 
 When installing git, remember to choose "Run Git from the Windows Command Prompt" on "Adjusting your PATH environment".
 
 ![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/efedd708-5fd9-45ca-b301-03fd71f83db2.png?resizeSmall&width=832)
+
+***
+
 
 
 ## 2. Install NodeJS components GLOBALLY using npm
@@ -30,6 +35,8 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 
 `$ npm install -g generator-meanjs `
 
+
+***
 
 **Quick npm definition** 
 
@@ -53,7 +60,11 @@ meanjs generator: code generator that will be used by Yo to create meanjs app.
 
 Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
+***
+
+
 
 ## 3. Install MeanJS LOCALLY using YO and Create MEAN App
+
 
 > **1. Locate your project folder**
