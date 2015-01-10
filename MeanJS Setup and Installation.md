@@ -5,7 +5,7 @@
 
 > **1. Prepare CLI: powershell (or win command promt)**
 
-> **2. install the following: phython, node.js, git, IDE (Webstorm or Sublime text)**
+> **2. Install the following: phython, node.js, git, IDE (Webstorm or Sublime text)**
 
 
 
@@ -84,9 +84,9 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 If you fail to see those folders and files, especially when lacking public/lib folder, go back "Attention" on 1. Prepare the following on your PC or run the following:
 
 
-$ npm cache clean 
-$ npm update 
-$ bower update 
+> $ npm cache clean 
+> $ npm update 
+> $ bower update 
 
 
 
