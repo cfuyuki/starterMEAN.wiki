@@ -3,7 +3,7 @@
 
 
 
-> **1. Windows command utility: powershell (or command promt)**
+> **1. Prepare CLI: powershell (or win command promt)**
 
 > **2. install the following: phython, node.js, git, IDE (Webstorm or Sublime text)**
 
@@ -24,7 +24,7 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 ## 2. Install NodeJS components GLOBALLY using npm
 
 
-> **1. Run the following commands**
+> **1. In your CLI, run the following commands**
 
 
 `$ npm install -g bower`
@@ -67,14 +67,24 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 ## 3. Install MeanJS LOCALLY using YO and Create MEAN App
 
 
-> **1. Locate your project folder**
+> **1. In your CLI, locate your project folder**
 
 `$ cd C:\Users\Chie\Documents\MEAN\starterMEAN`
 
-> **2. install meanjs by YO in the location above**
+> **2. Install meanjs by YO in the location above by running**
 
 `$ yo meanjs `
 
-> **Check your project folder should have the structure as seen below**
+> **3. Make sure that your project folder has the folder structure like you can see below**
 
 ![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/364e6fe9-07ef-45a5-88c6-eec2e1b34472.png?resizeSmall&width=832)
+
+*If you fail to see those, especially when you dont see foloder on public/lib go back "Attention" on 1. Prepare the following on your PC or run the following:
+
+
+$ npm cache clean 
+$ npm update 
+$ bower update 
+
+
+
