@@ -1,6 +1,6 @@
 The content of this repo is based on BOSSABLE's tutorial for meanjs stack application. ( [BOSSABLE.com Tutorial] (http://www.bossable.com/303/install-mean-stack/) day #0-1 )
 
-## 1. Prepare the following on your PC:
+## 1. Preparation:
 
 -Windows command utility
 powershell (or command promt)
