@@ -79,7 +79,9 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
 ![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/364e6fe9-07ef-45a5-88c6-eec2e1b34472.png?resizeSmall&width=832)
 
-*If you fail to see those, especially when you dont see foloder on public/lib go back "Attention" on 1. Prepare the following on your PC or run the following:
+**Attention**
+
+If you fail to see those folders and files, especially when lacking public/lib folder, go back "Attention" on 1. Prepare the following on your PC or run the following:
 
 
 $ npm cache clean 
