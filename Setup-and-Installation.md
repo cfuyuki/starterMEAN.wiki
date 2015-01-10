@@ -2,9 +2,11 @@
 ## 1. Preparation
 
 
+
 > 1. Windows command utility: powershell (or command promt)
 
 > 2. install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
+
 
 
 **Attention**
@@ -16,7 +18,9 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 
 ## 2. Install NodeJS components GLOBALLY using npm
 
+
 > 1. Run the following commands
+
 
 `$ npm install -g bower`
 
