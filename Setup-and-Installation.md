@@ -5,7 +5,9 @@
 
 -install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
 
---------------------------------------------------------------------------------------
+
+***
+
 **Attention**
 
 When installing git, remember to choose "Run Git from the Windows Command Prompt" on "Adjusting your PATH environment".
