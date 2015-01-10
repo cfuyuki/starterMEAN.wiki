@@ -3,8 +3,11 @@ The content of this repo is based on BOSSABLE's tutorial for meanjs stack applic
 ## 1. Preparation:
 
 -Windows command utility
+
 powershell (or command promt)
+
 -install the following
+
 phython, node.js, git, IDE (Webstorm or Sublime text)
 
 --------------------------------------------------------------------------------------
