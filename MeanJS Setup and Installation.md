@@ -95,7 +95,7 @@ If you fail to see those folders and files, especially when lacking public/lib f
 ## 4. Hook up Database to App using Grunt
 
 
-> 1. Signup and login to one of the following MongoDB Services:
+> **1. Signup and login to one of the following MongoDB Services:**
 
 * [MongoLab](https://mongolab.com/) : has a free plan
 
@@ -103,11 +103,11 @@ If you fail to see those folders and files, especially when lacking public/lib f
 
 * MongoDirector
 
-> 2. In database, create database
+> **2. In database, create database**
 
-> 3. Create database user and password
+> **3. Create database user and password**
 
-> 4. Find database url and copy it
+> **4. Find database url and copy it**
 
 > 5. In project folder, find config/env/development.js and the following lines (around line 4), replace db value with the database url, and then input database username and password on <dbuser> and <dbpassword>
 
@@ -121,4 +121,7 @@ If you fail to see those folders and files, especially when lacking public/lib f
 ![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/5f246eb3-1214-4667-a1f6-ca353761982a/Image.png?resizeSmall&width=832)
 
 
+## 5. It's Ready to Run Your App using grunt
 
+
+> **Execute grunt in your command liner.**
