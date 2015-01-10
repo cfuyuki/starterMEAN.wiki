@@ -1,12 +1,11 @@
 
 ## 1. Preparation
 
--Windows command utility: powershell (or command promt)
 
--install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
+> Windows command utility: powershell (or command promt)
 
+> install the following: phython, node.js, git, IDE (Webstorm or Sublime text)
 
-***
 
 **Attention**
 
@@ -16,6 +15,16 @@ When installing git, remember to choose "Run Git from the Windows Command Prompt
 
 
 ## 2. Install NodeJS components GLOBALLY using npm
+
+> Run the following command
+
+`$ npm install -g bower`
+
+`$ npm install -g grunt-cli`
+
+`$ npm install -g yo `
+
+`$ npm install -g generator-meanjs `
 
 
 **Note** 
@@ -36,11 +45,5 @@ grunt: task runner
 yo: scaffolding tool, input and pre-filling parts of your app based on your preferences (install app files on locally? )
 meanjs generator: code generator that will be used by Yo to create meanjs app.
 
-`$ npm install -g bower`
 
-`$ npm install -g grunt-cli`
-
-`$ npm install -g yo `
-
-`$ npm install -g generator-meanjs `
 
