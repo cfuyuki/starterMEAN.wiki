@@ -56,4 +56,4 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
 ## 3. Install MeanJS LOCALLY using YO and Create MEAN App
 
->** 1. Locate your project folder**
+> **1. Locate your project folder**
