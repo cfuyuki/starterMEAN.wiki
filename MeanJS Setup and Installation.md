@@ -75,7 +75,7 @@ Remember to run your command line utility as ADMINISTRATOR when excuting codes.
 
 `$ yo meanjs `
 
-> **3. Make sure that your project folder has the folder structure like the image below**
+> **3. Make sure that your project folder has the folder structure like below**
 
 ![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/364e6fe9-07ef-45a5-88c6-eec2e1b34472.png?resizeSmall&width=832)
 
@@ -89,6 +89,36 @@ If you fail to see those folders and files, especially when lacking public/lib f
 > $ npm update 
 
 > $ bower update 
+
+
+
+## 4. Hook up Database to App using Grunt
+
+
+> 1. Signup and login to one of the following MongoDB Services:
+
+* [MongoLab](https://mongolab.com/) : has a free plan
+
+* [Compose](https://www.compose.io/) (previously MongoHQ) : $8/m at minimum
+
+* MongoDirector
+
+> 1. In database, create database
+
+> 2. Create database user and password
+
+> 3. Find database url and copy it
+
+> 4. In project folder, find config/env/development.js and the following lines (around line 4), replace db value with the database url, and then input database username and password on <dbuser> and <dbpassword>
+
+` module.exports = {`
+`     db: 'mongodb://localhost/starterapp-dev',`
+
+
+![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/95002dcc-1891-46db-96f6-91ce8ae9804f.png?resizeSmall&width=832)
+
+
+![](https://www.evernote.com/shard/s447/sh/2b04073d-bdaa-4445-a739-ee1a37a3b607/c5eb6a85f968a63f/res/5f246eb3-1214-4667-a1f6-ca353761982a/Image.png?resizeSmall&width=832)
 
 
 
