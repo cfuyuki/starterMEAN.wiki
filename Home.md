@@ -3,6 +3,7 @@ The content of this repo is based on BOSSABLE's tutorial for meanjs stack applic
 
 [Demo](https://sleepy-tor-6568.herokuapp.com/#!/customers)  
 username: demo
+
 password: 12345678
 
 
