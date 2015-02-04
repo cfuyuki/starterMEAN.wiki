@@ -7,5 +7,5 @@ username: demo
 password: 12345678
 
 
-1. **MeanJS Setup and Installtion** ([evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
-2. **Folder Structure** ([evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
+1. **MeanJS Setup and Installtion** (Alternatively in [evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
+2. **Folder Structure** (Alternatively in [evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
