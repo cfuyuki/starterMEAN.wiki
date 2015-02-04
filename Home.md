@@ -1,5 +1,10 @@
 Welcome to the starterMEAN wiki!
-The content of this repo is based on BOSSABLE's tutorial for meanjs stack application. ( [BOSSABLE.com Tutorial] (http://www.bossable.com/303/install-mean-stack/) day #0-1 ) 
+The content of this repo is based on BOSSABLE's tutorial for meanjs stack application. ( [BOSSABLE.com Tutorial] (http://www.bossable.com/303/install-mean-stack/) day #0-1 )
+
+[Demo](https://sleepy-tor-6568.herokuapp.com/#!/customers)  
+username: demo
+password: 12345678
+
 
 1. **MeanJS Setup and Installtion** ([evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
 2. **Folder Structure** ([evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
