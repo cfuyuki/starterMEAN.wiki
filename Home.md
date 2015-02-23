@@ -8,4 +8,4 @@ The content of this repo is based on BOSSABLE's tutorial for meanjs stack applic
 ## Wiki Content 
 1. **[MeanJS Setup and Installtion](https://github.com/cfuyuki/starterMEAN/wiki/MeanJS-Setup-and-Installation)** (Alternatively in [evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
 2. **[Folder Structure](https://github.com/cfuyuki/starterMEAN/wiki/Folder-Structure)** (Alternatively in [evernote](http://www.evernote.com/l/Ab8rBAc9vapERac57ho3o7YHxetqhflopj8/))
-3. **[Hosting: Make Your App Production Mode](https://github.com/cfuyuki/starterMEAN/wiki/Hosting:-Make-Your-App-Production-Mode)** (Alternatively in [evernote](http://www.evernote.com/l/Ab_0nunA7qJIA7i0wTxWfIfm-RdUNc3WzOw/))
+3. **[Hosting: Make Your App Production Mode](https://github.com/cfuyuki/starterMEAN/wiki/Hosting:-Make-Your-App-Production-Mod)** (Alternatively in [evernote](http://www.evernote.com/l/Ab_0nunA7qJIA7i0wTxWfIfm-RdUNc3WzOw/))
